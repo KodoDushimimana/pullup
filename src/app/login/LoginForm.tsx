@@ -55,7 +55,7 @@ export default function LoginForm() {
         <IconBack />
       </Link>
       <div>
-        <h1 className="font-display text-[28px] font-bold">Sign in to barhop</h1>
+        <h1 className="font-display text-[28px] font-bold">Sign in to PullUp</h1>
         <p className="mt-1.5 text-sm text-muted">To comment, save bars, or manage your bar. No password needed.</p>
       </div>
 

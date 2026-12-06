@@ -3,7 +3,7 @@ import { getUserAndProfile } from "@/lib/supabase/server";
 import { BackHeader } from "@/components/ui";
 import RegisterForm from "./RegisterForm";
 
-export const metadata = { title: "Register your bar · barhop" };
+export const metadata = { title: "Register your bar · PullUp" };
 
 export default async function RegisterPage() {
   const { supabase, user } = await getUserAndProfile();

@@ -21,7 +21,7 @@ export default async function OwnerPage() {
     return (
       <>
         <main className="flex flex-1 flex-col gap-5 px-5 py-6">
-          <h1 className="font-display text-[26px] font-bold">Put your bar on barhop</h1>
+          <h1 className="font-display text-[26px] font-bold">Put your bar on PullUp</h1>
           <p className="text-sm leading-relaxed text-[#d6d6dc]">
             Tell Kampala when you&apos;re open, post happy hours, deals and DJ flyers, and answer customers&apos; questions. Free during the pilot.
           </p>
@@ -30,7 +30,7 @@ export default async function OwnerPage() {
               <IconShield className="h-5 w-5 shrink-0 text-amber" />
               <span>
                 To keep fake listings out, we check every bar before it goes live. You&apos;ll need the <b>owner&apos;s phone number</b>, the{" "}
-                <b>business address</b> and your <b>URA TIN</b>. These stay private: only you and the barhop team can see them.
+                <b>business address</b> and your <b>URA TIN</b>. These stay private: only you and the PullUp team can see them.
               </span>
             </div>
           </Notice>
@@ -79,7 +79,7 @@ export default async function OwnerPage() {
         )}
         {bar.status === "rejected" && (
           <Notice tone="error">
-            <b>Your registration wasn&apos;t approved.</b> {bar.review_note ?? "Contact the barhop team for details."}
+            <b>Your registration wasn&apos;t approved.</b> {bar.review_note ?? "Contact the PullUp team for details."}
           </Notice>
         )}
         {bar.status === "suspended" && (

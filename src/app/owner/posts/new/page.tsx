@@ -3,7 +3,7 @@ import { getUserAndProfile } from "@/lib/supabase/server";
 import { BackHeader } from "@/components/ui";
 import PostForm from "./PostForm";
 
-export const metadata = { title: "New post · barhop" };
+export const metadata = { title: "New post · PullUp" };
 
 export default async function NewPostPage() {
   const { supabase, user } = await getUserAndProfile();

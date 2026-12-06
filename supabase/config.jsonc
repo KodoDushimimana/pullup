@@ -4,7 +4,7 @@
   // https://supabase.com/docs/guides/local-development/cli/config
   // A string used to distinguish different Supabase projects on the same host. Defaults to the
   // working directory name when running `supabase init`.
-  "project_id": "barhop",
+  "project_id": "pullup",
 
   "api": {
     "enabled": true,
@@ -285,11 +285,11 @@
       // Sign-in emails carry a 6-digit code ({{ .Token }}) instead of only a link
       "template": {
         "magic_link": {
-          "subject": "Your barhop sign-in code",
+          "subject": "Your PullUp sign-in code",
           "content_path": "./supabase/templates/magic_link.html"
         },
         "confirmation": {
-          "subject": "Your barhop sign-in code",
+          "subject": "Your PullUp sign-in code",
           "content_path": "./supabase/templates/confirmation.html"
         }
       },

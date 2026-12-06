@@ -19,7 +19,7 @@ async function user(email, name) {
 }
 
 const ids = {
-  admin: await user("admin@example.com", "Barhop Admin"),
+  admin: await user("admin@example.com", "PullUp Admin"),
   mango: await user("mango@example.com", "Mango Yard Manager"),
   social: await user("social@example.com", "Kisementi Social"),
   river: await user("river@example.com", "Riverside Lounge"),

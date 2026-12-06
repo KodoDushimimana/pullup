@@ -24,7 +24,7 @@ export default async function TonightPage() {
       <header className="flex flex-col gap-3.5 px-5 pb-3 pt-5">
         <div className="flex items-center justify-between">
           <Link href="/" className="font-display text-[26px] font-bold tracking-tight">
-            bar<span className="text-amber">hop</span>
+            pull<span className="text-amber">up</span>
           </Link>
           <span className="flex h-11 items-center gap-1.5 rounded-full border border-line bg-surface px-3.5 text-sm font-medium">
             <IconPin /> Kampala

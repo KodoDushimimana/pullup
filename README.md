@@ -1,4 +1,4 @@
-# barhop
+# PullUp
 
 A light, phone-first web app showing what's on tonight in Kampala. Bars post whether they're open, plus happy hours, deals and events (with flyers). Customers browse without an account, and sign in to comment.
 

@@ -54,7 +54,7 @@ export default function RegisterForm() {
       <fieldset className="flex flex-col gap-4 rounded-2xl border border-line bg-surface p-4">
         <legend className="section-label px-1">Verification · private</legend>
         <p className="-mt-1 text-[13px] leading-relaxed text-muted">
-          Only you and the barhop team see these. We use them to confirm the bar is real before it goes live.
+          Only you and the PullUp team see these. We use them to confirm the bar is real before it goes live.
         </p>
         <div>
           <label htmlFor="owner_phone" className="label">Owner&apos;s phone number</label>

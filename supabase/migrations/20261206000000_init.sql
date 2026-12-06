@@ -1,4 +1,4 @@
--- barhop: initial schema
+-- PullUp: initial schema
 -- Kampala first. Posts expire at the next 6 AM East Africa Time.
 
 create extension if not exists pgcrypto;
