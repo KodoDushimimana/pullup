@@ -32,7 +32,14 @@ export default function LoginForm() {
     e.preventDefault();
     setBusy(true);
     setError(null);
-    const { error } = await supabase.auth.signInWithOtp({ email: email.trim(), options: { shouldCreateUser: true } });
+    const { error } = await supabase.auth.signInWithOtp({
+      email: email.trim(),
+      options: {
+        shouldCreateUser: true,
+        // the email carries a 6-digit code once the template includes it; the link works either way
+        emailRedirectTo: `${window.location.origin}/auth/callback?next=${encodeURIComponent(next)}`,
+      },
+    });
     setBusy(false);
     if (error) return setError(error.status === 429 ? "Too many tries. Wait a minute, then try again." : "Couldn't send the code. Check the email address.");
     setStep("code");
@@ -84,7 +91,7 @@ export default function LoginForm() {
       ) : (
         <form onSubmit={verify} className="flex flex-col gap-4">
           <p className="text-sm text-[#d6d6dc]">
-            We sent a 6-digit code to <b>{email}</b>. It can take a minute, and check your spam folder.
+            We sent an email to <b>{email}</b>. Enter the 6-digit code from it, or tap the sign-in link in the email on this phone. It can take a minute, so check your spam folder too.
           </p>
           <div>
             <label htmlFor="code" className="label">Code</label>
